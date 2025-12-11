@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CleanKitchen Pembersih Dapur</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(90deg, #4a90e2, #7ed957); /* Sesuaikan warna: biru dan hijau untuk tema bersih dan segar */
+            color: #2f4f2f;
+        }
+        header {
+            background: linear-gradient(90deg, #a3d9f5, #b3e5fc); /* Sesuaikan warna header menjadi biru muda */
+            padding: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center; /* Diubah menjadi center untuk menengahkan logo */
+            color: #2f2f2f;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 28px;
+            font-weight: bold;
+        }
+        .logo {
+            font-size: 20px;
+            font-weight: bold;
+        }
+        .container {
+            padding: 30px;
+            max-width: 1100px;
+            margin: auto;
+        }
+        .section {
+            margin-bottom: 60px;
+        }
+        .product-box {
+            display: flex;
+            gap: 30px;
+            background: #ffffff;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 0 10px #00000015;
+        }
+        .product-box img {
+            width: 300px;
+            border-radius: 10px;
+        }
+        button {
+            background: #4a90e2; /* Sesuaikan warna tombol menjadi biru */
+            padding: 10px 18px;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            cursor: pointer;
+            color: #fff;
+        }
+        button:hover {
+            background: #357abd; /* Sesuaikan hover biru gelap */
+        }
+        .team {
+            display: flex;
+            gap: 20px;
+        }
+        .team-member {
+            background: #ffffff;
+            padding: 15px;
+            border-radius: 10px;
+            flex: 1;
+            text-align: center;
+            box-shadow: 0 0 10px #00000015;
+        }
+        .team-member img {
+            width: 150px;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 50%;
+            margin-bottom: 10px;
+        }
+
+        .team-wrapper {
+            background: #ffffff55;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 0 12px #00000020;
+            margin-top: 20px;
+        }
+
+        .team-inner {
+            display: flex;
+            gap: 20px;
+            justify-content: space-between;
+        }
+
+        .team-box {
+            background: linear-gradient(135deg, #ffffff, #e3f2fd); /* Sesuaikan gradien biru muda */
+            padding: 15px;
+            border-radius: 12px;
+            flex: 1;
+            text-align: center;
+            box-shadow: 0 0 10px #00000015;
+        }
+
+        .team-box img {
+            width: 120px;
+            height: 120px;
+            object-fit: cover;
+            border-radius: 50%;
+            margin-bottom: 10px;
+            border: 2px solid white;
+        }
+
+/* ABOUT US BOX */
+.about-section {
+    background: linear-gradient(135deg, #ffffff, #ffffff);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0px 4px 12px #00000025;
+    margin-bottom: 40px;
+    text-align: center; /* DIBUAT TENGAH */
+}
+
+.about-section h1 {
+    color: #0b3d02;
+    margin-bottom: 15px;
+}
+
+.about-section p {
+    color: #1f4918;
+    font-size: 16px;
+    line-height: 1.6;
+    max-width: 800px;        /* supaya lebih rapi */
+    margin: 0 auto;          /* biar paragraf tetap center */
+}
+
+
+
+/* TIM KAMI */
+.team-section {
+    background: linear-gradient(135deg, #ffffff, #ffffff);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0px 4px 12px #00000025;
+}
+
+.team-section h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #0b3d02;
+    font-size: 28px;
+}
+
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 25px;
+}
+
+.team-card {
+    background: #ffffff;
+    padding: 15px;
+    border-radius: 14px;
+    box-shadow: 0px 4px 12px #00000020;
+    border: 2px solid #4a90e250; /* Sesuaikan border biru */
+    transition: 0.3s;
+}
+
+.team-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0px 6px 16px #00000030;
+}
+
+.team-card img {
+    width: 100%;
+    aspect-ratio: 1/1;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 10px;
+}
+
+.team-card h5 {
+    font-size: 20px;
+    font-weight: bold;
+    color: #0b3d02;
+    margin-bottom: 5px;
+}
+
+.team-card p {
+    font-size: 15px;
+    color: #2a5a26;
+}
+
+
+    </style>
+</head>
+<body>
+    <header>
+    <div class="logo" style="display: flex; justify-content: center; align-items: center;">
+        <img src="img/logo.jpg" 
+            alt="CleanKitchen Logo" 
+            style="
+                height:55px; 
+                width:55px;
+                vertical-align:middle; 
+                margin-right:10px; 
+                object-fit:cover;
+                border-radius:50%;
+                border:2px solid #ffffff;
+            ">
+        <span style="font-size:26px; font-weight:bold;">CleanKitchen</span>
+    </div>
+</header>
+
+    <div class="container">
+
+        <!-- PRODUK PEMBERSIH PIRING -->
+        <div class="section">
+            
+            <div class="product-box">
+                <img src="img/produk.jpg" alt="Pembersih Piring" />
+                <div>
+                    <h2>Pembersih CleanKitchen</h2>
+                    <p>Pembersih dapur efektif dengan formula ramah lingkungan, menghilangkan noda dan lemak dengan cepat, membuat bersih berkilau.</p>
+                    <h3>Harga: Rp 15.000</h3>
+                    <a href="https://wa.me/6281320810696" target="_blank"><button>Pesan via WhatsApp</button></a>
+                </div>
+            </div>
+        </div>
+
+
+<!-- PROFIL TIM -->
+
+            <!-- KONTEN UTAMA ABOUT US -->
+<section class="about-section">
+    <h1>Tentang Kami</h1>
+    <p>
+        Website ini dibuat sebagai proyek tugas dari guru kami untuk mengembangkan
+        kemampuan membuat web penjualan. Ide ini muncul dari salah satu anggota 
+        kelompok yang memiliki usaha produk pembersih dapur, sehingga kami memutuskan membuat website 
+        penjualan Pembersih dapur. 
+    </p>
+    <p>
+        Kami ingin menghadirkan tampilan web yang menarik, mudah digunakan, dan
+        mencerminkan kebersihan serta efektivitas produk pembersih dapur kami. Melalui proyek
+        ini, kami belajar berkolaborasi, membagi tugas, dan menuangkan ide kreatif
+        menjadi sebuah karya digital yang bermanfaat.
+    </p>
+</section>
+
+
+<!-- TIM KAMI SECTION -->
+<section class="team-section">
+    <h2>Tim Kami</h2>
+
+    <div class="team-grid">
+
+        <div class="team-card">
+            <img src="img/rizky.jpg" alt="Foto rizky">
+            <h5>Rizky Raehan Fernando</h5>
+            <p>Peracik formula pembersih dengan bahan yang efektif dan aman untuk digunakan sehari-hari.</p>
+        </div>
+
+        <div class="team-card">
+            <img src="img/defan.jpg" alt="Foto defan">
+            <h5>Moh Defan Fadilah</h5>
+            <p>Pembuat Web: bertanggung jawab atas desain dan pembuatan website.</p>
+        </div>
+
+        <div class="team-card">
+            <img src="img/ardan.jpg" alt="Foto ardan">
+            <h5>Ardan Arras Ferdinand</h5>
+            <p>Menyusun laporan proyek, dokumentasi, dan memastikan hasil tertulis dengan baik.</p>
+        </div>
+
+    </div>
+</section>
+
+
+</body>
+</html>
